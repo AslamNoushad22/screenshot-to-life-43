@@ -1,12 +1,12 @@
-# Screenshot to Life (43)
+# Screenshot to Life
 
-Imported website: https://github.com/AslamNoushad22/screenshot-to-life.git
+Imported website: https://github.com/AslamNoushad22/screenshot-to-life-43.git
 
 This project was built with [Lovable](https://lovable.dev).
 
 ## Build with Lovable
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/2aae2fb1-83f4-436e-aa36-8edb402d19c8).
+Continue developing this project in the [Lovable editor](https://lovable.dev/projects/135b9c09-defd-402e-afd0-75f173a2011d).
 
 - **Ship faster**: describe what you want to build and Lovable handles the code.
 - **Stay in sync**: every change made in Lovable is committed straight to this repository.
