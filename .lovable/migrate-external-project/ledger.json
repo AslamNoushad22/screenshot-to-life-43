@@ -1,7 +1,7 @@
 [
   {"capability":"code","source":"GitHub repository AslamNoushad22/screenshot-to-life at 29ba206","outcome":"migrate unchanged","status":"pending","next_action":"verify build, tests and running app"},
   {"capability":"uploaded file bytes: pictures","source":"4 WebP files attached by the owner, byte sizes equal to the source pointers","outcome":"uploaded to this project's asset storage under the original names","status":"pending","next_action":"verify in running app"},
-  {"capability":"uploaded file bytes: intro video","source":"invitation-intro.mp4 pointer bound to the source project's storage (401 from here)","outcome":"not transferred; photographic intro sequence used meanwhile","status":"blocked","next_action":"owner attaches invitation-intro.mp4"},
+  {"capability":"uploaded file bytes: intro video","source":"invitation-intro.mp4 attached by the owner, 11433406 bytes as in the source pointer","outcome":"uploaded to this project's asset storage","status":"pending","next_action":"verify playback"},
   {"capability":"unused source pictures","source":"ivory-architectural-niche.webp, royal-ivory-opening.webp pointers (no references in code)","outcome":"not transferred","status":"accepted","next_action":""},
   {"capability":"schema","source":"none detected","outcome":"not applicable","status":"verified","next_action":""},
   {"capability":"records","source":"none detected","outcome":"not applicable","status":"verified","next_action":""},

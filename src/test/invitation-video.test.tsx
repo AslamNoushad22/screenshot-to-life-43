@@ -2,8 +2,9 @@ import { act, fireEvent, render, screen } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { Route as IndexRoute } from "@/routes/index";
 
+import introVideo from "@/assets/invitation-intro.mp4.asset.json";
 
-const VIDEO_SRC = "/invitation-intro.mp4";
+const VIDEO_SRC = introVideo.url;
 
 function renderHome() {
   const Component = IndexRoute.options.component!;

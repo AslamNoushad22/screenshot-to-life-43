@@ -37,4 +37,4 @@
 ## Import into this project
 - [x] Bring in the invitation's original code and styling unchanged.
 - [x] Add the four original pictures (opening background, opening card, thread, arch).
-- [ ] Add the original intro video — waiting on the owner to attach invitation-intro.mp4; the photographic sequence plays meanwhile.
+- [x] Add the original intro video (owner's file, same size as the original).
